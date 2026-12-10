@@ -2,7 +2,7 @@
     "description": "Removes watch later playlist from all open tabs",
     "manifest_version": 3,
     "name": "WLRemover",
-    "version": "1.0",
+    "version": "1.1",
     "homepage_url": "https://github.com/frog-wrangler/WLRemover",
     "icons": {
       "32": "icons/wl_icon_32.png",
