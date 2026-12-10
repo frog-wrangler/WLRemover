@@ -33,9 +33,11 @@ document.addEventListener("click", async (e) => {
 
         tabs.forEach(tab => {
             const newUrl = getNewUrl(tab.url);
-            browser.tabs.update(tab.id, {
-                url: newUrl,
-            });
+            if (newUrl != tab.url) {
+                browser.tabs.update(tab.id, {
+                    url: newUrl,
+                });
+            }
         });
         await Promise.all(changes);
     }
